@@ -1,0 +1,7 @@
+# Roblox Studio temporary lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Blender backup files
+*.blend1
+*.blend2
